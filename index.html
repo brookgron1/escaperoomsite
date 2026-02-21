@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>CRYPT-TIC Escape Room • Nha Trang</title>
+  <meta name="description" content="Escape room in Nha Trang. Book a time, pay deposit, and play in 60 minutes."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="bg" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true"></div>
+        <div class="brand-text">
+          <div class="brand-title">CRYPT-TIC</div>
+          <div class="brand-sub" data-i18n="tagline">Escape Room</div>
+        </div>
+      </div>
+
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Menu">☰</button>
+
+      <nav class="nav">
+        <a href="#home" data-i18n="nav_home">Home</a>
+        <a href="#details" data-i18n="nav_details">Details</a>
+        <a href="#pricing" data-i18n="nav_pricing">Pricing</a>
+        <a href="#booking" data-i18n="nav_booking">Booking</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <div class="lang-and-mode">
+        <div class="lang">
+          <button class="lang-btn" data-lang="en" type="button">EN</button>
+          <button class="lang-btn" data-lang="vi" type="button">VI</button>
+          <button class="lang-btn" data-lang="ru" type="button">RU</button>
+          <button class="lang-btn" data-lang="ko" type="button">KR</button>
+        </div>
+        <button id="dark-toggle" class="dark-toggle" type="button" aria-label="Dark mode">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="home" class="hero">
+      <div class="hero-card">
+        <div class="pill" data-i18n="pill">Private bookings • 60 minutes • Up to 8 players</div>
+        <h1 data-i18n="hero_title">CRYPT-TIC Escape Room</h1>
+        <p class="lead" data-i18n="hero_lead">Locked in together, your team searches for clues and solves puzzles to escape within 60 minutes.</p>
+
+        <div class="cta-row">
+          <a class="btn primary" href="#booking" data-i18n="cta_book">Book / Ask</a>
+          <a class="btn ghost" href="#details" data-i18n="cta_learn">See how it works</a>
+        </div>
+
+        <div class="quick">
+          <div class="quick-item">
+            <div class="quick-label" data-i18n="quick_hours_label">Hours</div>
+            <div class="quick-value" data-i18n="quick_hours_value">By appointment • 11am–12am daily</div>
+          </div>
+
+          <div class="quick-item">
+            <div class="quick-label" data-i18n="quick_phone_label">Fast contact</div>
+            <div class="quick-actions">
+              <a class="chip" href="#" data-link="tel"><svg viewBox='0 0 24 24' width='18' height='18' fill='currentColor' aria-hidden='true'><path d='M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.85 21 3 13.15 3 3a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.24 1.01l-2.2 2.2z'/></svg><span data-i18n="btn_call">Call</span></a>
+              <a class="chip" href="#" data-link="sms"><svg viewBox='0 0 24 24' width='18' height='18' fill='currentColor' aria-hidden='true'><path d='M4 4h16a2 2 0 0 1 2 2v13a1 1 0 0 1-1 1H7l-4 3V6a2 2 0 0 1 2-2zm2 5h12v2H6V9zm0 4h9v2H6v-2z'/></svg><span data-i18n="btn_text">Text</span></a>
+              <a class="chip" href="#" data-link="zalo"><svg viewBox='0 0 24 24' width='18' height='18' fill='currentColor' aria-hidden='true'><path d='M12 2C6.48 2 2 6.02 2 10.97c0 2.84 1.47 5.37 3.77 7.03V22l3.66-2.01c.83.2 1.7.31 2.57.31 5.52 0 10-4.02 10-8.97S17.52 2 12 2zm3.73 12.21H8.27v-1.46l5.52-6.3H8.5V5h7.23v1.46l-5.52 6.3h5.52v1.45z'/></svg><span>Zalo</span></a>
+              <a class="chip" href="#" data-link="kakao"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.86 1.88 5.39 4.7 6.82-.2.7-.74 2.56-.85 3-.14.58.21.57.44.42.18-.12 2.88-1.95 4.05-2.75.55.08 1.12.12 1.7.12 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/></svg><span>Kakao</span></a>
+              <a class="chip" href="#" data-link="whatsapp"><svg viewBox='0 0 32 32' width='18' height='18' fill='currentColor' aria-hidden='true'><path d='M19.11 17.37c-.27-.14-1.62-.8-1.87-.89-.25-.09-.43-.14-.61.14-.18.27-.7.89-.86 1.07-.16.18-.32.2-.59.07-.27-.14-1.15-.42-2.19-1.35-.81-.72-1.36-1.61-1.52-1.88-.16-.27-.02-.41.12-.55.12-.12.27-.32.41-.48.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.48-.07-.14-.61-1.47-.84-2.01-.22-.54-.45-.46-.61-.47h-.52c-.18 0-.48.07-.73.34-.25.27-.95.93-.95 2.27s.97 2.64 1.11 2.82c.14.18 1.91 2.91 4.63 4.08.65.28 1.16.45 1.55.58.65.21 1.25.18 1.72.11.52-.08 1.62-.66 1.85-1.3.23-.64.23-1.19.16-1.3-.07-.11-.25-.18-.52-.32z'/><path d='M26.7 5.3A13.48 13.48 0 0 0 16 1.5C8.54 1.5 2.5 7.54 2.5 15c0 2.38.62 4.7 1.8 6.74L2.5 30.5l9-1.76A13.43 13.43 0 0 0 16 28.5c7.46 0 13.5-6.04 13.5-13.5 0-3.6-1.4-6.98-2.8-9.7zM16 26.3c-2.03 0-4.02-.55-5.76-1.6l-.41-.24-5.34 1.04 1.01-5.2-.27-.43A11.22 11.22 0 0 1 4.8 15C4.8 8.8 9.8 3.8 16 3.8S27.2 8.8 27.2 15 22.2 26.3 16 26.3z'/></svg><span>WhatsApp</span></a>
+              <a class="chip" href="#" data-link="maps"><svg viewBox='0 0 24 24' width='18' height='18' fill='currentColor' aria-hidden='true'><path d='M12 2a7 7 0 0 1 7 7c0 5.25-7 13-7 13S5 14.25 5 9a7 7 0 0 1 7-7zm0 9.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z'/></svg><span data-i18n="btn_maps">Maps</span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="muted small hint-inline" data-i18n="screenshot_note">After booking, send a screenshot of your payment to approve your time.</div>
+      </div>
+
+      <div class="hero-side">
+        <div class="panel">
+          <h3 data-i18n="side_title">Bring your friends. Beat the clock.</h3>
+          <ul class="bullets">
+            <li data-i18n="b1">Search the room for hidden clues</li>
+            <li data-i18n="b2">Solve puzzles and unlock the next steps</li>
+            <li data-i18n="b3">A fully immersive, mentally challenging experience</li>
+          </ul>
+          <div class="note" data-i18n="side_note">Great for friends, dates, birthdays, work events — or a boring Wednesday.</div>
+        </div>
+
+        <div class="panel panel-dark">
+          <h3 data-i18n="challenge_title">Think you can escape?</h3>
+          <p data-i18n="challenge_text">Prove it. Book a slot and beat the room.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="details" class="section">
+      <h2 data-i18n="details_title">How it works</h2>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-num">01</div>
+          <h3 data-i18n="d1_title">Arrive & get briefed</h3>
+          <p data-i18n="d1_text">We explain rules, safety, and your mission. Then the timer starts.</p>
+        </div>
+        <div class="card">
+          <div class="card-num">02</div>
+          <h3 data-i18n="d2_title">Explore & solve</h3>
+          <p data-i18n="d2_text">Find clues, connect patterns, and unlock progress as a team.</p>
+        </div>
+        <div class="card">
+          <div class="card-num">03</div>
+          <h3 data-i18n="d3_title">Escape in 60 minutes</h3>
+          <p data-i18n="d3_text">Race against time. Communicate. Think fast. Escape.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section">
+      <h2 data-i18n="pricing_title">Pricing</h2>
+      <div class="pricing">
+        <div class="price-card">
+          <div class="price-top">
+            <div class="price-big">350k</div>
+            <div class="price-sub" data-i18n="price_prebook_sub">per person • pre-book</div>
+          </div>
+          <div class="divider"></div>
+          <ul class="checklist">
+            <li data-i18n="price_min_charge">Minimum charge: 4 people (2–3 players still pay 4×350k)</li>
+            <li data-i18n="price_max">Max 8 people (8 players = 8×350k)</li>
+            <li data-i18n="price_deposit">Deposit minimum: 350.000đ to hold any booking</li>
+            <li data-i18n="price_save">Save 50k/person vs paying on arrival</li>
+          </ul>
+          <a class="btn primary full" href="#" id="book-now" data-i18n="cta_booknow">Book now</a>
+        </div>
+
+        <div class="price-card">
+          <div class="price-top">
+            <div class="price-big">400k</div>
+            <div class="price-sub" data-i18n="price_walkin_sub">per person • pay on arrival</div>
+          </div>
+          <div class="divider"></div>
+          <ul class="checklist">
+            <li data-i18n="price_walkin_rule1">No deposit • subject to availability</li>
+            <li data-i18n="price_walkin_rule2">Recommended: book ahead to lock your time</li>
+            <li data-i18n="price_hours">Hours: 11:00–00:00 daily (last start 23:00)</li>
+          </ul>
+          <a class="btn ghost full" href="#contact" data-i18n="cta_textcall">Text / Call</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="booking" class="section">
+      <h2 data-i18n="booking_title">Booking</h2>
+      <div class="contact compact">
+        <div class="card">
+          <h3 data-i18n="booking_calendar_title">Choose a time</h3>
+          <a class="btn primary full booking-open-top" href="#" id="openBookingBtn" target="_blank" rel="noopener" data-i18n="booking_open">Open booking form</a>
+          <p class="muted" style="margin-top:10px" data-i18n="booking_calendar_text">Pick a slot (11:00–00:00). Last start 23:00. Request pending until confirmed.</p>
+          <div class="divider" style="margin-top:14px"></div>
+
+          <div class="muted small" data-i18n="booking_hint">Calendar not loading? Use the contact buttons to reserve.</div>
+
+          
+
+          <div class="paycalc" aria-label="Price calculator">
+                  <div class="paycalc-top">
+                    <div class="paycalc-title">Players & price</div>
+                    <div class="paycalc-select">
+                      <label for="calcPlayers" class="sr-only">Players</label>
+                      <select id="calcPlayers" aria-label="Players"></select>
+                    </div>
+                  </div>
+                  <div class="paycalc-lines">
+                    <div class="paycalc-line"><span>Prepay (VietQR)</span><strong id="calcPrepay">—</strong></div>
+                    <div class="paycalc-line muted"><span>Pay on arrival</span><strong id="calcArrival">—</strong></div>
+                    <div class="paycalc-line"><span>Deposit only</span><strong id="calcDeposit">—</strong></div>
+                  </div>
+                  <div class="muted small" id="calcNote">Minimum charge applies (4 players). VietQR prepay is cheaper.</div>
+                </div>
+
+<div class="booking-actions" style="margin-top:14px">
+            <a class="chip" href="#" data-link="tel"><svg viewBox='0 0 24 24' width='18' height='18' fill='currentColor' aria-hidden='true'><path d='M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.85 21 3 13.15 3 3a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.24 1.01l-2.2 2.2z'/></svg><span data-i18n="btn_call">Call</span></a>
+            <a class="chip" href="#" data-link="sms"><svg viewBox='0 0 24 24' width='18' height='18' fill='currentColor' aria-hidden='true'><path d='M4 4h16a2 2 0 0 1 2 2v13a1 1 0 0 1-1 1H7l-4 3V6a2 2 0 0 1 2-2zm2 5h12v2H6V9zm0 4h9v2H6v-2z'/></svg><span data-i18n="btn_text">Text</span></a>
+            <a class="chip" href="#" data-link="zalo"><svg viewBox='0 0 24 24' width='18' height='18' fill='currentColor' aria-hidden='true'><path d='M12 2C6.48 2 2 6.02 2 10.97c0 2.84 1.47 5.37 3.77 7.03V22l3.66-2.01c.83.2 1.7.31 2.57.31 5.52 0 10-4.02 10-8.97S17.52 2 12 2zm3.73 12.21H8.27v-1.46l5.52-6.3H8.5V5h7.23v1.46l-5.52 6.3h5.52v1.45z'/></svg><span>Zalo</span></a>
+            <a class="chip" href="#" data-link="whatsapp"><svg viewBox='0 0 32 32' width='18' height='18' fill='currentColor' aria-hidden='true'><path d='M19.11 17.37c-.27-.14-1.62-.8-1.87-.89-.25-.09-.43-.14-.61.14-.18.27-.7.89-.86 1.07-.16.18-.32.2-.59.07-.27-.14-1.15-.42-2.19-1.35-.81-.72-1.36-1.61-1.52-1.88-.16-.27-.02-.41.12-.55.12-.12.27-.32.41-.48.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.48-.07-.14-.61-1.47-.84-2.01-.22-.54-.45-.46-.61-.47h-.52c-.18 0-.48.07-.73.34-.25.27-.95.93-.95 2.27s.97 2.64 1.11 2.82c.14.18 1.91 2.91 4.63 4.08.65.28 1.16.45 1.55.58.65.21 1.25.18 1.72.11.52-.08 1.62-.66 1.85-1.3.23-.64.23-1.19.16-1.3-.07-.11-.25-.18-.52-.32z'/><path d='M26.7 5.3A13.48 13.48 0 0 0 16 1.5C8.54 1.5 2.5 7.54 2.5 15c0 2.38.62 4.7 1.8 6.74L2.5 30.5l9-1.76A13.43 13.43 0 0 0 16 28.5c7.46 0 13.5-6.04 13.5-13.5 0-3.6-1.4-6.98-2.8-9.7zM16 26.3c-2.03 0-4.02-.55-5.76-1.6l-.41-.24-5.34 1.04 1.01-5.2-.27-.43A11.22 11.22 0 0 1 4.8 15C4.8 8.8 9.8 3.8 16 3.8S27.2 8.8 27.2 15 22.2 26.3 16 26.3z'/></svg><span>WhatsApp</span></a>
+          </div>
+
+          <div class="booking-cta" style="margin-top:14px">
+            <a id="open-booking" class="btn primary full" href="#" target="_blank" rel="noopener" data-i18n="booking_open">Open booking form</a>
+</div>
+        </div>
+
+        <div class="card">
+          <h3 data-i18n="booking_deposit_title">Deposit (VietQR)</h3>
+          <p class="muted" data-i18n="booking_deposit_text">Minimum deposit 350.000đ to hold. Full prepay optional.</p>
+                    <div class="paycard">
+            <div class="paycard-head">
+              <div class="paycard-logos" aria-hidden="true">
+                <span class="logo-chip vietqr">VietQR</span>
+                <span class="logo-chip vietpay">VietPay</span>
+              </div>
+              <div class="paycard-note" data-i18n="pay_note">Open your banking app → Scan to pay</div>
+            </div>
+
+            <div class="paycard-body">
+              <div class="paycard-qr">
+                <img id="vietqr" src="" alt="VietQR payment QR" class="qr-code" loading="lazy">
+              </div>
+
+              <div class="paycard-info">
+                <div class="payrow">
+                  <div class="k" data-i18n="pay_name_label">Name</div>
+                  <div class="v">Nha Trang Escape Room</div>
+                </div>
+                <div class="payrow">
+                  <div class="k" data-i18n="pay_account_label">Account</div>
+                  <div class="v">1064551196</div>
+                  <button class="copy" data-copy="1064551196" type="button" aria-label="Copy account" data-i18n="copy_btn">Copy</button>
+                </div>
+
+
+                <a id="open-vietqr" class="btn ghost full" href="#" target="_blank" rel="noopener" data-i18n="booking_open_vietqr">Open VietQR</a>
+                <a id="pay-card" class="btn ghost full" href="#" target="_blank" rel="noopener">Pay by card (PayPal)</a>
+                <div class="muted small" data-i18n="pay_tip">Tip: after paying, send a screenshot on Zalo/WhatsApp so we can approve your booking.</div>
+              </div>
+            </div>
+          </div>
+          <ul class="checklist">
+            <li data-i18n="booking_step1">Scan QR → pay deposit</li>
+            <li data-i18n="booking_step2">Send screenshot (Zalo/WhatsApp)</li>
+            <li data-i18n="booking_step3">We confirm your time</li>
+          </ul>
+          <div class="muted small" data-i18n="booking_email_note">Optional: add email in the booking form to receive approval updates.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2 data-i18n="contact_title">Contact</h2>
+      <div class="contact compact">
+        <div class="card">
+          <h3 data-i18n="contact_book">Contact & reservations</h3>
+          <p class="muted" data-i18n="contact_text">Message or call to reserve. After paying deposit, send screenshot to confirm.</p>
+
+          <div class="social-buttons">
+            <a class="chip big" href="#" data-link="whatsapp"><svg viewBox='0 0 32 32' width='18' height='18' fill='currentColor' aria-hidden='true'><path d='M19.11 17.37c-.27-.14-1.62-.8-1.87-.89-.25-.09-.43-.14-.61.14-.18.27-.7.89-.86 1.07-.16.18-.32.2-.59.07-.27-.14-1.15-.42-2.19-1.35-.81-.72-1.36-1.61-1.52-1.88-.16-.27-.02-.41.12-.55.12-.12.27-.32.41-.48.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.48-.07-.14-.61-1.47-.84-2.01-.22-.54-.45-.46-.61-.47h-.52c-.18 0-.48.07-.73.34-.25.27-.95.93-.95 2.27s.97 2.64 1.11 2.82c.14.18 1.91 2.91 4.63 4.08.65.28 1.16.45 1.55.58.65.21 1.25.18 1.72.11.52-.08 1.62-.66 1.85-1.3.23-.64.23-1.19.16-1.3-.07-.11-.25-.18-.52-.32z'/><path d='M26.7 5.3A13.48 13.48 0 0 0 16 1.5C8.54 1.5 2.5 7.54 2.5 15c0 2.38.62 4.7 1.8 6.74L2.5 30.5l9-1.76A13.43 13.43 0 0 0 16 28.5c7.46 0 13.5-6.04 13.5-13.5 0-3.6-1.4-6.98-2.8-9.7zM16 26.3c-2.03 0-4.02-.55-5.76-1.6l-.41-.24-5.34 1.04 1.01-5.2-.27-.43A11.22 11.22 0 0 1 4.8 15C4.8 8.8 9.8 3.8 16 3.8S27.2 8.8 27.2 15 22.2 26.3 16 26.3z'/></svg><span>WhatsApp</span></a>
+            <a class="chip big" href="#" data-link="zalo"><svg viewBox='0 0 24 24' width='18' height='18' fill='currentColor' aria-hidden='true'><path d='M12 2C6.48 2 2 6.02 2 10.97c0 2.84 1.47 5.37 3.77 7.03V22l3.66-2.01c.83.2 1.7.31 2.57.31 5.52 0 10-4.02 10-8.97S17.52 2 12 2zm3.73 12.21H8.27v-1.46l5.52-6.3H8.5V5h7.23v1.46l-5.52 6.3h5.52v1.45z'/></svg><span>Zalo</span></a>
+            <a class="chip big" href="#" data-link="kakao"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.86 1.88 5.39 4.7 6.82-.2.7-.74 2.56-.85 3-.14.58.21.57.44.42.18-.12 2.88-1.95 4.05-2.75.55.08 1.12.12 1.7.12 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/></svg><span>KakaoTalk</span></a>
+            <a class="chip big" href="#" data-link="sms"><svg viewBox='0 0 24 24' width='18' height='18' fill='currentColor' aria-hidden='true'><path d='M4 4h16a2 2 0 0 1 2 2v13a1 1 0 0 1-1 1H7l-4 3V6a2 2 0 0 1 2-2zm2 5h12v2H6V9zm0 4h9v2H6v-2z'/></svg><span data-i18n="btn_text">Text</span></a>
+            <a class="chip big" href="#" data-link="tel"><svg viewBox='0 0 24 24' width='18' height='18' fill='currentColor' aria-hidden='true'><path d='M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.85 21 3 13.15 3 3a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.24 1.01l-2.2 2.2z'/></svg><span data-i18n="btn_call">Call</span></a>
+            <a class="chip big" href="#" data-link="maps"><svg viewBox='0 0 24 24' width='18' height='18' fill='currentColor' aria-hidden='true'><path d='M12 2a7 7 0 0 1 7 7c0 5.25-7 13-7 13S5 14.25 5 9a7 7 0 0 1 7-7zm0 9.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z'/></svg><span data-i18n="btn_maps">Maps</span></a>
+          </div>
+
+          <div class="small muted" data-i18n="contact_hours">By appointment • 11:00–00:00 daily</div>
+        </div>
+
+        <div class="card">
+          <h3 data-i18n="contact_location_title">Location</h3>
+          <p class="muted" data-i18n="contact_location_text">Nha Trang • Khánh Hòa • Việt Nam</p>
+          <div class="divider"></div>
+          <div class="small muted" data-i18n="contact_note">Send deposit screenshot after booking to confirm.</div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="muted">© <span id="year"></span> CRYPT-TIC</div>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
